@@ -16,3 +16,5 @@ npx skills add jetro623/skills
 ```
 
 Ou copie a pasta da skill para `~/.claude/skills/`.
+
+O `SKILL.md` na raiz junta as duas skills em uma só, para ferramentas que leem só a raiz do repositório (como o Maestro). As pastas em `skills/` têm as versões separadas.
