@@ -6,6 +6,8 @@ Skills no formato Agent Skills (`SKILL.md`), compatíveis com Claude Code, Maest
 | --- | --- |
 | `github-tarefas-complexas` | Features, bugs, refatorações e PRs em repositórios GitHub |
 | `integracao-apis-ia` | Sistemas que integram APIs de IA (multi-provedor, streaming, custo, segurança) |
+| `programacao-github-apis-ia` | As duas anteriores juntas, em uma skill só |
+| `frontend-design-autoral` | Front-end e design com identidade própria, sem cara de IA |
 
 ## Instalar
 
@@ -17,4 +19,4 @@ npx skills add jetro623/skills
 
 Ou copie a pasta da skill para `~/.claude/skills/`.
 
-O `SKILL.md` na raiz junta as duas skills em uma só, para ferramentas que leem só a raiz do repositório (como o Maestro). As pastas em `skills/` têm as versões separadas.
+O `SKILL.md` na raiz é a skill `frontend-design-autoral`, para ferramentas que instalam só a raiz do repositório (como o Maestro). As demais ficam em `skills/`.
